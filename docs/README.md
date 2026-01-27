@@ -30,12 +30,8 @@ ___
 ## Workflow
 
 Follow these steps to build your own IACA-OS image :
-* [Configure swap](swap.md)
-* [Install IACA Layer](iaca-layer.md)
 
+1. [Configure swap](swap.md)
+2. [Install IACA Layer](iaca-layer.md)
+3. [Export to IACA image file](export.md)
 
-
-
-## See :
-
-* [Emulating Raspberry Pi 4 with Qemu](https://gist.github.com/cGandom/23764ad5517c8ec1d7cd904b923ad863)
