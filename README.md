@@ -22,30 +22,15 @@ The goal is to ensure a reproducible, optimized, and secure base environment for
 
 ---
 
-## 🏗️ Project Status
-
-> This project is currently **under active development** and is considered to be in an "Under Construction" phase.
-
-Most of the ongoing work and the latest features can be found in the `dev` branch. We recommend checking that branch for the most up-to-date progress.
-
----
-
 ## 🚀 Getting Started
 
-*Detailed build instructions and requirements will be added soon. Below is a high-level overview of the planned process.*
+### Build from the official Raspberry Pi OS image
 
-### Prerequisites
+> See [docs/README.md ↗️](docs/README.md) 
 
-- A Raspberry Pi (models compatible with current Raspberry Pi OS)
-- A Linux environment for building the image
-- Basic knowledge of Raspberry Pi OS and shell scripting
+### Upgrade image
 
-### Planned Build Process
-
-1.  **Download** the latest stable Raspberry Pi OS Lite image.
-2.  **Apply** IACA OS base configurations (system tweaks).
-3.  **Install** essential IACA OS core components.
-4.  **Generate** the finalized IACA OS Base image.
+* `20260331` to `20260818` : [iaca-os-20260331-to-20260818.md ↗️](upgrade/iaca-os-20260331-to-20260818.md)
 
 ---
 
