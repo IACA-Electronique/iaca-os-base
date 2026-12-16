@@ -6,11 +6,19 @@
   # IACA OS BASE
 
   [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
-  [![Status: Under Construction](https://img.shields.io/badge/Status-Under%20Construction-orange.svg)](https://github.com/iaca-electronique/iaca-os-base/tree/development)
+  [![Status: For development only](https://img.shields.io/badge/Status-For%20development%20only-orange.svg)](https://github.com/iaca-electronique/iaca-os-base/tree/development)
 
   **The foundation for IACA OS, built upon Raspberry Pi OS.**
 
 </div>
+
+---
+
+## ⚠️ Important Notice
+
+**IACA-OS is intended for development only and must not be used in production.**
+
+This image is built upon Raspberry Pi OS and is not hardened or validated for production deployments. For production environments, prefer a [**Yocto-based image**](https://gitlab.iaca-electronique.com/iaca-os/yocto/iaca-os-yocto-demo) instead.
 
 ---
 
@@ -30,6 +38,7 @@ The goal is to ensure a reproducible, optimized, and secure base environment for
 
 ### Upgrade image
 
+* `20260818` to `20261215` : [iaca-os-20260818-to-20261215.md ↗️](upgrade/iaca-os-20260818-to-20261215.md)
 * `20260331` to `20260818` : [iaca-os-20260331-to-20260818.md ↗️](upgrade/iaca-os-20260331-to-20260818.md)
 
 ---
