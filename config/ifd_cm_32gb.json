@@ -1,27 +1,34 @@
 {
-  "tag": "",
-  "part_uuid": "0x07bcd46a",
+  "version": 3,
+  "disk_uuid": "0x07bcd46a",
+  "table_type": "MBR",
   "content": [
     {
       "index": 0,
       "fs_type": "fat",
       "data_file": "0",
       "free_space_size": 0,
-      "size": 256000000
+      "size": 256000000,
+      "part_uuid": "0x07bcd46a-01",
+      "label": "BOOT"
     },
     {
       "index": 1,
       "fs_type": "ext4",
       "data_file": "1",
       "free_space_size": 0,
-      "size": 16537047020
+      "size": 16537047020,
+      "part_uuid": "0x07bcd46a-02",
+      "label": "root"
     },
     {
       "index": 2,
       "fs_type": "ext4",
       "data_file": "2",
       "free_space_size": 0,
-      "size": 67108864
+      "size": 67108864,
+      "part_uuid": "0x07bcd46a-03",
+      "label": "data"
     }
   ]
 }
